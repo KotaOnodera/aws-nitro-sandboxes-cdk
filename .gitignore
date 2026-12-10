@@ -1,0 +1,14 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# デプロイする人が作る設定ファイル（テンプレートは config/config.example.ts）
+config/config.ts
+
+# CDK がデプロイ先のアカウント ID と AZ を記録するファイル。アカウントごとに作り直されるのでコミットしない
+cdk.context.json
